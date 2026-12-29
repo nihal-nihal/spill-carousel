@@ -1,7 +1,15 @@
 # Spill Carousel
 
-Each image has its own brightness map. The transition starts under the arrow and curls around bright highlights and dark silhouettes.
+What if the photograph got to decide how the next slide came in? Tap an arrow and watch the transition find its way around the light and shadow in each image.
+
+![Preview](poster.jpg)
+
+## Try it
 
 Press either arrow to pour the next scene into view.
 
-Open index.html in a modern browser. The silent demo.mp4 shows a sample gesture.
+Run `python3 -m http.server 8000` in this directory and open [localhost:8000](http://localhost:8000/).
+
+[More experiments by Nihal Ghotale](https://nihal.digital/?view=playground)
+
+
